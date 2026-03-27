@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Haritha Vankayalapati — Full Stack Software Engineer. Java, Spring Boot, React, AWS, Microservices. Based in Lowell, MA."/>
+  <title>Haritha Vankayalapati — Full Stack Engineer</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <!-- ░░ LOADER ░░ -->
+  <div id="loader" class="loader">
+    <div class="loader-content">
+      <div class="loader-initials">HV</div>
+      <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+      <p class="loader-label">Loading portfolio…</p>
+    </div>
+  </div>
+
+  <!-- ░░ CURSOR (desktop only) ░░ -->
+  <div id="dot" class="cur-dot"></div>
+  <div id="ring" class="cur-ring"></div>
+
+  <!-- ░░ NAVBAR ░░ -->
+  <header id="navbar">
+    <div class="nav-wrap">
+      <a href="#hero" class="brand">haritha<span class="brand-dot">.</span></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about"      class="nl">About</a>
+        <a href="#skills"     class="nl">Skills</a>
+        <a href="#projects"   class="nl">Projects</a>
+        <a href="#experience" class="nl">Experience</a>
+        <a href="#contact"    class="nl">Contact</a>
+      </nav>
+
+      <div class="nav-right">
+        <a href="mailto:harithavankayalapati09@gmail.com" class="hire-btn">
+          Hire Me <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <button class="burger" id="burger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ░░ MOBILE DRAWER ░░ -->
+  <div class="drawer" id="drawer">
+    <button class="drawer-close" id="drawerClose"><i class="fa-solid fa-xmark"></i></button>
+    <div class="drawer-links">
+      <a href="#about"      class="dl">About</a>
+      <a href="#skills"     class="dl">Skills</a>
+      <a href="#projects"   class="dl">Projects</a>
+      <a href="#experience" class="dl">Experience</a>
+      <a href="#contact"    class="dl">Contact</a>
+    </div>
+    <div class="drawer-socials">
+      <a href="mailto:harithavankayalapati09@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+      <a href="https://www.linkedin.com/in/harithaneha/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      <a href="https://github.com/HarithaV99" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- ████████████████ HERO ████████████████ -->
+    <section id="hero" class="hero">
+      <div class="hero-noise"></div>
+      <div class="hero-glow g1"></div>
+      <div class="hero-glow g2"></div>
+
+      <div class="hero-inner">
+        <div class="hero-left">
+          <div class="hero-available fade-in" style="--d:0ms">
+            <span class="avail-dot"></span> Available for new roles
+          </div>
+
+          <h1 class="hero-h1 fade-in" style="--d:120ms">
+            <span class="h1-line">Full Stack</span>
+            <span class="h1-line italic">Software</span>
+            <span class="h1-line">Engineer<span class="accent-dot">.</span></span>
+          </h1>
+
+          <div class="hero-byline fade-in" style="--d:260ms">
+            <span class="hero-name">Haritha Vankayalapati</span>
+            <span class="byline-div">|</span>
+            <span class="hero-loc"><i class="fa-solid fa-location-dot"></i> Lowell, MA</span>
+          </div>
+
+          <p class="hero-desc fade-in" style="--d:360ms">
+            Full Stack Software Engineer & QA Analyst with expertise in Java, Spring Boot, React, and cloud deployments.
+            Currently ensuring quality at <strong>CVS Health</strong> —
+            from test planning and API validation to end-to-end regression testing.
+          </p>
+
+          <div class="hero-btns fade-in" style="--d:460ms">
+            <a href="#projects" class="btn primary">
+              <i class="fa-solid fa-code"></i> View My Work
+            </a>
+            <a href="#contact" class="btn ghost">
+              <i class="fa-solid fa-paper-plane"></i> Let's Talk
+            </a>
+          </div>
+
+          <!-- quick links row -->
+          <div class="hero-quick fade-in" style="--d:560ms">
+            <a href="mailto:harithavankayalapati09@gmail.com" class="quick-link">
+              <i class="fa-solid fa-envelope"></i> harithavankayalapati09@gmail.com
+            </a>
+            <a href="https://github.com/HarithaV99" target="_blank" class="quick-link">
+              <i class="fab fa-github"></i> HarithaV99
+            </a>
+            <a href="https://www.linkedin.com/in/harithaneha/" target="_blank" class="quick-link">
+              <i class="fab fa-linkedin"></i> harithaneha
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-right fade-in" style="--d:200ms">
+          <div class="profile-card">
+            <div class="pc-top">
+              <div class="pc-avatar" style="background:none;padding:0;overflow:hidden;"><img src="haritha-photo.jpeg" alt="Haritha Vankayalapati" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;"/></div>
+              <div class="pc-badge"><span class="pc-dot"></span> Open to Work</div>
+            </div>
+            <div class="pc-name">Haritha Vankayalapati</div>
+            <div class="pc-role">Full Stack Software Engineer</div>
+            <div class="pc-chips">
+              <span>Java</span><span>Spring Boot</span><span>React</span>
+              <span>AWS</span><span>Kafka</span><span>Docker</span>
+              <span>Microservices</span><span>PostgreSQL</span>
+            </div>
+            <div class="pc-stats">
+              <div class="pc-stat"><strong>M.S.</strong><span>CS Grad</span></div>
+              <div class="pc-sdiv"></div>
+              <div class="pc-stat"><strong>GPA</strong><span>3.7 / 4.0</span></div>
+              <div class="pc-sdiv"></div>
+              <div class="pc-stat"><strong>QA</strong><span>Analyst</span></div>
+            </div>
+            <div class="pc-actions">
+              <a href="mailto:harithavankayalapati09@gmail.com" class="pc-btn mail">
+                <i class="fa-solid fa-envelope"></i> Email Me
+              </a>
+              <a href="https://www.linkedin.com/in/harithaneha/" target="_blank" class="pc-btn linkedin">
+                <i class="fab fa-linkedin"></i> Connect
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- scroll hint -->
+      <div class="scroll-hint fade-in" style="--d:700ms">
+        <div class="sh-line"></div>
+        <span>scroll down</span>
+      </div>
+    </section>
+
+    <!-- ░░ TICKER ░░ -->
+    <div class="ticker">
+      <div class="ticker-track">
+        <span>Java</span><i class="fa-solid fa-diamond sep"></i>
+        <span>Spring Boot</span><i class="fa-solid fa-diamond sep"></i>
+        <span>React.js</span><i class="fa-solid fa-diamond sep"></i>
+        <span>Angular</span><i class="fa-solid fa-diamond sep"></i>
+        <span>Microservices</span><i class="fa-solid fa-diamond sep"></i>
+        <span>Apache Kafka</span><i class="fa-solid fa-diamond sep"></i>
+        <span>AWS · EC2 · S3 · Lambda</span><i class="fa-solid fa-diamond sep"></i>
+        <span>Docker</span><i class="fa-solid fa-diamond sep"></i>
+        <span>Kubernetes</span><i class="fa-solid fa-diamond sep"></i>
+        <span>PostgreSQL</span><i class="fa-solid fa-diamond sep"></i>
+        <span>MongoDB</span><i class="fa-solid fa-diamond sep"></i>
+        <span>Jenkins CI/CD</span><i class="fa-solid fa-diamond sep"></i>
+        <span>TypeScript</span><i class="fa-solid fa-diamond sep"></i>
+        <span>Hibernate</span><i class="fa-solid fa-diamond sep"></i>
+        <!-- duplicate -->
+        <span>Java</span><i class="fa-solid fa-diamond sep"></i>
+        <span>Spring Boot</span><i class="fa-solid fa-diamond sep"></i>
+        <span>React.js</span><i class="fa-solid fa-diamond sep"></i>
+        <span>Angular</span><i class="fa-solid fa-diamond sep"></i>
+        <span>Microservices</span><i class="fa-solid fa-diamond sep"></i>
+        <span>Apache Kafka</span><i class="fa-solid fa-diamond sep"></i>
+        <span>AWS · EC2 · S3 · Lambda</span><i class="fa-solid fa-diamond sep"></i>
+        <span>Docker</span><i class="fa-solid fa-diamond sep"></i>
+        <span>Kubernetes</span><i class="fa-solid fa-diamond sep"></i>
+        <span>PostgreSQL</span><i class="fa-solid fa-diamond sep"></i>
+        <span>MongoDB</span><i class="fa-solid fa-diamond sep"></i>
+        <span>Jenkins CI/CD</span><i class="fa-solid fa-diamond sep"></i>
+        <span>TypeScript</span><i class="fa-solid fa-diamond sep"></i>
+        <span>Hibernate</span><i class="fa-solid fa-diamond sep"></i>
+      </div>
+    </div>
+
+    <!-- ████████████████ ABOUT ████████████████ -->
+    <section id="about" class="section about">
+      <div class="container">
+        <div class="about-grid">
+
+          <div class="about-visual reveal">
+            <div class="av-card" style="overflow:hidden; border-radius:18px; padding:0; background:var(--bg2); border:1px solid var(--border2); position:relative;">
+              <img src="haritha-photo.jpeg" alt="Haritha Vankayalapati"
+                style="width:100%; height:100%; object-fit:cover; object-position:center 15%; display:block; border-radius:18px;"/>
+              <div class="av-floats">
+                <div class="av-float f1"><i class="fa-brands fa-java"></i> Java Dev</div>
+                <div class="av-float f2"><i class="fa-solid fa-cloud"></i> AWS Cloud</div>
+                <div class="av-float f3"><i class="fa-solid fa-graduation-cap"></i> M.S. CS · 3.7 GPA</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-text reveal">
+            <p class="eyebrow">01 — about me</p>
+            <h2 class="sh">
+              Engineer by training,<br/>
+              <em>QA Analyst</em> by craft.
+            </h2>
+            <p class="about-p">
+              Hey, I'm Haritha — a Computer Science graduate based in
+              <strong>Lowell, MA</strong>. I recently completed my
+              <strong>Master of Science in Computer Science (GPA 3.7)</strong>
+              at UMass Lowell, and I work across the full software lifecycle — from writing clean, reliable code to making sure it's thoroughly tested before it reaches users.
+            </p>
+            <p class="about-p">
+              I'm currently a <strong>Software QA Analyst at CVS Health</strong>, where I develop test plans, execute 43+ test cases across functional, regression, integration, and cross-browser testing, conduct API testing with Postman, and support UAT for a full-stack healthcare web application.
+            </p>
+            <p class="about-p">
+              On the development side, I've built full-stack applications using Java, Spring Boot, React, and PostgreSQL — working with REST APIs, microservices, and cloud deployments on AWS. I enjoy both the craft of building software and the discipline of making sure it's dependable.
+            </p>
+
+            <ul class="about-facts">
+              <li><i class="fa-solid fa-check-circle"></i> <strong>CVS Health</strong> — Software QA Analyst (Sep 2024 – Present)</li>
+              <li><i class="fa-solid fa-check-circle"></i> M.S. Computer Science — UMass Lowell (GPA 3.7)</li>
+              <li><i class="fa-solid fa-check-circle"></i> B.E. Computer Science — JNTU Kakinada (GPA 3.6)</li>
+            </ul>
+
+            <div class="about-ctas">
+              <a href="mailto:harithavankayalapati09@gmail.com" class="btn primary">
+                <i class="fa-solid fa-envelope"></i> Email Me
+              </a>
+              <a href="https://www.linkedin.com/in/harithaneha/" target="_blank" class="btn ghost">
+                <i class="fab fa-linkedin"></i> LinkedIn
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ████████████████ SKILLS ████████████████ -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="sec-hd reveal">
+          <p class="eyebrow">02 — skills</p>
+          <h2 class="sh">What I bring to the table</h2>
+          <p class="sdesc">Technologies I use in production — not just on a resume.</p>
+        </div>
+
+        <div class="skills-grid">
+
+          <div class="sg-card reveal">
+            <div class="sg-label"><i class="fa-solid fa-flask-vial"></i> QA & Testing</div>
+            <div class="sg-pills">
+              <span>Manual Testing</span><span>Test Plan Development</span><span>Test Case Design</span>
+              <span>Regression Testing</span><span>Functional Testing</span><span>Integration Testing</span>
+              <span>System Testing</span><span>Defect Tracking & Root Cause Analysis</span>
+              <span>API Testing</span><span>Cross-Browser & Cross-Platform Testing</span><span>UAT Support</span>
+            </div>
+          </div>
+
+          <div class="sg-card reveal">
+            <div class="sg-label"><i class="fa-solid fa-wrench"></i> Tools</div>
+            <div class="sg-pills">
+              <span>Microsoft Test Manager</span><span>TFS</span><span>JIRA</span>
+              <span>Postman</span><span>Swagger</span><span>Git</span><span>GitHub</span>
+              <span>Jenkins</span><span>Maven</span><span>Gradle</span>
+            </div>
+          </div>
+
+          <div class="sg-card reveal">
+            <div class="sg-label"><i class="fa-solid fa-code"></i> Languages</div>
+            <div class="sg-pills">
+              <span>Java</span><span>JavaScript</span><span>TypeScript</span>
+              <span>Python</span><span>SQL</span>
+            </div>
+          </div>
+
+          <div class="sg-card reveal">
+            <div class="sg-label"><i class="fa-solid fa-layer-group"></i> Frameworks & Testing Libs</div>
+            <div class="sg-pills">
+              <span>JUnit</span><span>Mockito</span><span>Spring Boot</span>
+              <span>React.js</span><span>Angular</span><span>REST APIs</span><span>Microservices</span>
+            </div>
+          </div>
+
+          <div class="sg-card reveal">
+            <div class="sg-label"><i class="fa-solid fa-database"></i> Databases</div>
+            <div class="sg-pills">
+              <span>MySQL</span><span>PostgreSQL</span><span>MongoDB</span><span>Oracle</span>
+            </div>
+          </div>
+
+          <div class="sg-card reveal">
+            <div class="sg-label"><i class="fa-solid fa-cloud"></i> Cloud & DevOps</div>
+            <div class="sg-pills">
+              <span>AWS EC2</span><span>AWS S3</span><span>AWS RDS</span>
+              <span>Docker</span><span>CI/CD Pipelines</span>
+            </div>
+          </div>
+
+          <div class="sg-card reveal">
+            <div class="sg-label"><i class="fa-solid fa-arrows-spin"></i> Methodologies</div>
+            <div class="sg-pills">
+              <span>Agile</span><span>Scrum</span><span>TDD</span><span>Continuous Integration</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ████████████████ PROJECTS ████████████████ -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <div class="sec-hd reveal">
+          <p class="eyebrow">03 — projects</p>
+          <h2 class="sh">Selected Work</h2>
+          <p class="sdesc">Full-stack builds — every one deployed and functional.</p>
+        </div>
+
+        <div class="projects-list">
+
+          <div class="proj-card reveal">
+            <div class="proj-left">
+              <div class="proj-num">01</div>
+              <div class="proj-icon"><i class="fa-solid fa-robot"></i></div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-hd">
+                <h3>AI-Powered Job Application Tracker</h3>
+                <div class="proj-links">
+                  <a href="https://github.com/HarithaV99" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                  <a href="#" title="Live Demo"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+              </div>
+              <p>Full-stack application integrating <strong>OpenAI GPT-4 API</strong> to analyze job descriptions and generate resume match scores and cover letters. Includes test plans, API validation with Postman, JUnit/Mockito unit tests, and cross-browser compatibility coverage.</p>
+              <div class="proj-tags">
+                <span>Java 17</span><span>Spring Boot</span><span>OpenAI API</span>
+                <span>React 18</span><span>PostgreSQL</span><span>Docker</span><span>AWS EC2</span><span>JWT</span>
+              </div>
+            </div>
+            <div class="proj-preview">
+              <div class="mock-window">
+                <div class="mw-bar"><span class="r"></span><span class="y"></span><span class="g"></span></div>
+                <div class="mw-body">
+                  <div class="mw-row"><div class="mw-k">Resume Match</div><div class="mw-v green">● 87% Score</div></div>
+                  <div class="mw-row"><div class="mw-k">GPT-4 API</div><div class="mw-v">Connected</div></div>
+                  <div class="mw-row"><div class="mw-k">Cover Letter</div><div class="mw-v">Generated</div></div>
+                  <div class="mw-row"><div class="mw-k">Test Cases</div><div class="mw-v">Passing ✓</div></div>
+                  <div class="mw-code"><code>analyzeJobDescription(jd, resume)</code><code>→ matchScore + coverLetter</code></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="proj-card reveal">
+            <div class="proj-left">
+              <div class="proj-num">02</div>
+              <div class="proj-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-hd">
+                <h3>Microservices E-Commerce Platform</h3>
+                <div class="proj-links">
+                  <a href="https://github.com/HarithaV99" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                  <a href="#" title="Live Demo"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+              </div>
+              <p>Built 4 Spring Boot microservices (User, Product, Order, Payment) with <strong>Apache Kafka</strong> for event-driven order processing. Developed test plans covering unit, integration, and regression testing across all microservices. API tested with Postman; Dockerized and deployed on AWS.</p>
+              <div class="proj-tags">
+                <span>Java</span><span>Spring Boot</span><span>Apache Kafka</span>
+                <span>React</span><span>PostgreSQL</span><span>Docker</span><span>AWS EC2</span><span>JWT</span>
+              </div>
+            </div>
+            <div class="proj-preview">
+              <div class="mock-window">
+                <div class="mw-bar"><span class="r"></span><span class="y"></span><span class="g"></span></div>
+                <div class="mw-body ec-body">
+                  <div class="ec-nav">🛒 ShopApp <span>Cart (3) ▸</span></div>
+                  <div class="ec-grid">
+                    <div class="ec-item"><div class="ec-thumb c1"></div><div class="ec-info"><div class="ec-nm">Product A</div><div class="ec-pr">$49.99</div></div></div>
+                    <div class="ec-item"><div class="ec-thumb c2"></div><div class="ec-info"><div class="ec-nm">Product B</div><div class="ec-pr">$29.99</div></div></div>
+                    <div class="ec-item"><div class="ec-thumb c3"></div><div class="ec-info"><div class="ec-nm">Product C</div><div class="ec-pr">$89.00</div></div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="proj-card reveal">
+            <div class="proj-left">
+              <div class="proj-num">03</div>
+              <div class="proj-icon"><i class="fa-solid fa-calendar-check"></i></div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-hd">
+                <h3>EventHub — College Event Management Platform</h3>
+                <div class="proj-links">
+                  <a href="https://github.com/HarithaV99" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                  <a href="#" title="Live Demo"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+              </div>
+              <p>Full-stack web application for managing college events with <strong>REST APIs</strong> for registration, user interaction, and workflows. Executed manual and regression test cases for UI flows and API responses; supported UAT with stakeholders for event registration and user interaction scenarios.</p>
+              <div class="proj-tags">
+                <span>Java</span><span>Spring Boot</span><span>React</span>
+                <span>MySQL</span><span>REST APIs</span><span>HTML5</span><span>CSS3</span>
+              </div>
+            </div>
+            <div class="proj-preview">
+              <div class="mock-window">
+                <div class="mw-bar"><span class="r"></span><span class="y"></span><span class="g"></span></div>
+                <div class="mw-body">
+                  <div class="mw-row"><div class="mw-k">Events</div><div class="mw-v green">● 12 Active</div></div>
+                  <div class="mw-row"><div class="mw-k">Registrations</div><div class="mw-v">248 users</div></div>
+                  <div class="mw-row"><div class="mw-k">UAT Status</div><div class="mw-v">Passed ✓</div></div>
+                  <div class="mw-row"><div class="mw-k">API Endpoints</div><div class="mw-v">Validated</div></div>
+                  <div class="mw-code"><code>POST /api/events/register</code><code>→ 200 OK</code></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /projects-list -->
+      </div>
+    </section>
+
+    <!-- ████████████████ EXPERIENCE ████████████████ -->
+    <section id="experience" class="section exp-section">
+      <div class="container">
+        <div class="sec-hd reveal">
+          <p class="eyebrow">04 — experience</p>
+          <h2 class="sh">Where I've Worked</h2>
+        </div>
+
+        <div class="exp-layout">
+          <div class="exp-tabs reveal">
+            <button class="et active" data-panel="cvs">
+              <span class="et-co">CVS Health</span>
+              <span class="et-period">Sep 2024 – Present</span>
+            </button>
+          </div>
+
+          <div class="exp-panels">
+            <div class="ep active" id="ep-cvs">
+              <div class="ep-header">
+                <div>
+                  <h3 class="ep-role">Software QA Analyst</h3>
+                  <span class="ep-company">@ CVS Health (Contractor)</span>
+                </div>
+                <span class="ep-badge">Current</span>
+              </div>
+              <ul class="ep-list">
+                <li>Developed a comprehensive QA test plan covering objectives, scope, strategy, schedule, and exit criteria across <strong>6 testing modules</strong> for a full-stack healthcare web application (patient registration, appointment management, service workflows)</li>
+                <li>Designed and executed <strong>43+ test cases</strong> spanning functional, regression, integration, and cross-browser/cross-platform testing, achieving a <strong>98% pass rate</strong></li>
+                <li>Performed cross-browser compatibility testing across <strong>Chrome, Firefox, Safari, and Edge</strong> on both desktop and mobile devices, ensuring consistent application behavior</li>
+                <li>Supported <strong>User Acceptance Testing (UAT)</strong> by validating 4+ real-world patient scenarios including registration, appointment booking, and service request workflows</li>
+                <li>Conducted <strong>API testing using Postman</strong> across 12+ REST endpoints, validating request/response accuracy, authentication flows, and error handling scenarios</li>
+                <li>Tracked, analyzed, and resolved <strong>8+ defects</strong> using structured defect lifecycle management; performed root cause analysis and ensured system stability through continuous regression testing</li>
+                <li>Collaborated with developers and stakeholders in an <strong>Agile/Scrum environment</strong>, raising issues through established project management channels and reporting quality status to the project manager</li>
+              </ul>
+              <div class="ep-stack">
+                <span>Java 17</span><span>Spring Boot</span><span>React 18</span>
+                <span>PostgreSQL</span><span>JUnit</span><span>Mockito</span>
+                <span>Postman</span><span>Docker</span><span>AWS EC2</span><span>JWT</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education -->
+        <div class="edu-block reveal">
+          <p class="eyebrow" style="margin-top:4rem">education</p>
+          <div class="edu-cards">
+            <div class="edu-card">
+              <div class="edu-ico"><i class="fa-solid fa-graduation-cap"></i></div>
+              <div class="edu-info">
+                <div class="edu-deg">Master of Science — Computer Science</div>
+                <div class="edu-uni">University of Massachusetts Lowell</div>
+                <div class="edu-meta">Lowell, MA · GPA: <strong>3.7 / 4.0</strong> · May 2025</div>
+              </div>
+            </div>
+            <div class="edu-card">
+              <div class="edu-ico"><i class="fa-solid fa-building-columns"></i></div>
+              <div class="edu-info">
+                <div class="edu-deg">Bachelor of Engineering — Computer Science</div>
+                <div class="edu-uni">JNTU Kakinada, India</div>
+                <div class="edu-meta">GPA: <strong>3.6 / 4.0</strong> · May 2023</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ████████████████ CONTACT ████████████████ -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-grid">
+
+          <!-- Left: heading + info -->
+          <div class="cg-left reveal">
+            <p class="eyebrow">05 — contact</p>
+            <h2 class="sh contact-h">
+              Let's build<br/>
+              <em>something great.</em>
+            </h2>
+            <p class="contact-sub">
+              I'm actively looking for full-stack and backend engineering roles.
+              Whether it's a quick intro or a detailed discussion — reach out.
+              I respond within 24 hours.
+            </p>
+
+            <!-- Contact Cards — all real, all clickable -->
+            <div class="contact-cards">
+
+              <a href="mailto:harithavankayalapati09@gmail.com" class="cc">
+                <div class="cc-icon mail-ic"><i class="fa-solid fa-envelope"></i></div>
+                <div class="cc-info">
+                  <div class="cc-label">Email me directly</div>
+                  <div class="cc-val">harithavankayalapati09@gmail.com</div>
+                </div>
+                <i class="fa-solid fa-arrow-right cc-arr"></i>
+              </a>
+
+              <a href="https://www.linkedin.com/in/harithaneha/" target="_blank" class="cc">
+                <div class="cc-icon li-ic"><i class="fab fa-linkedin"></i></div>
+                <div class="cc-info">
+                  <div class="cc-label">Connect on LinkedIn</div>
+                  <div class="cc-val">linkedin.com/in/harithaneha</div>
+                </div>
+                <i class="fa-solid fa-arrow-right cc-arr"></i>
+              </a>
+
+              <a href="https://github.com/HarithaV99" target="_blank" class="cc">
+                <div class="cc-icon gh-ic"><i class="fab fa-github"></i></div>
+                <div class="cc-info">
+                  <div class="cc-label">GitHub — view my code</div>
+                  <div class="cc-val">github.com/HarithaV99</div>
+                </div>
+                <i class="fa-solid fa-arrow-right cc-arr"></i>
+              </a>
+
+              <!-- WhatsApp / chat link using phone -->
+              <a href="https://wa.me/19784231498" target="_blank" class="cc">
+                <div class="cc-icon wa-ic"><i class="fab fa-whatsapp"></i></div>
+                <div class="cc-info">
+                  <div class="cc-label">Chat on WhatsApp</div>
+                  <div class="cc-val">+1 (978) 423-1498</div>
+                </div>
+                <i class="fa-solid fa-arrow-right cc-arr"></i>
+              </a>
+
+              <!-- Phone call -->
+              <a href="tel:+19784231498" class="cc">
+                <div class="cc-icon ph-ic"><i class="fa-solid fa-phone"></i></div>
+                <div class="cc-info">
+                  <div class="cc-label">Call me</div>
+                  <div class="cc-val">+1 (978) 423-1498</div>
+                </div>
+                <i class="fa-solid fa-arrow-right cc-arr"></i>
+              </a>
+
+            </div>
+          </div>
+
+          <!-- Right: mailto CTA card -->
+          <div class="cg-right reveal">
+            <div class="cf-card" style="display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:1.5rem;padding:3rem 2rem;">
+              <div style="font-size:3rem;line-height:1;"><i class="fa-solid fa-envelope-open-text" style="color:var(--accent);"></i></div>
+              <h3 class="cf-title" style="margin:0;">Let's Talk</h3>
+              <p class="cf-sub" style="margin:0;">The fastest way to reach me is directly by email. Click below and your email app will open with my address pre-filled — just write your message and hit send.</p>
+              <a href="mailto:harithavankayalapati09@gmail.com?subject=Reaching%20out%20from%20your%20portfolio" class="btn primary full-w" style="max-width:320px;">
+                <i class="fa-solid fa-paper-plane"></i> Email Me Directly
+              </a>
+              <p class="cf-note" style="margin:0;">
+                <i class="fa-solid fa-clock"></i>
+                I typically respond within 24 hours.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ████████████████ FOOTER ████████████████ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="foot-inner">
+        <div class="foot-brand">
+          <span class="foot-name">Haritha Vankayalapati</span>
+          <span class="foot-role">Full Stack Software Engineer · Lowell, MA</span>
+        </div>
+        <div class="foot-links">
+          <a href="mailto:harithavankayalapati09@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+          <a href="https://www.linkedin.com/in/harithaneha/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="https://github.com/HarithaV99" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://wa.me/19784231498" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        <div class="foot-copy">
+          <span>© 2025 Haritha Vankayalapati</span>
+          <a href="#hero" class="back-top"><i class="fa-solid fa-arrow-up"></i> Back to top</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
